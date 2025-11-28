@@ -1,0 +1,23 @@
+﻿# 魔法少女的魔女裁判 - 文本框生成器 GUI 版
+# Python >= 3.10
+
+# 图像处理
+Pillow>=10.0.0
+pilmoji>=2.0.4
+emoji==1.7.0
+
+# GUI 框架
+PyQt6>=6.5.0
+
+# 键盘监听
+keyboard>=0.13.5
+
+# 剪贴板操作
+pyperclip>=1.9.0
+
+# Windows 系统调用
+pywin32>=306
+psutil>=5.9.0
+
+# 打包工具 (开发依赖)
+# pyinstaller>=6.0.0
